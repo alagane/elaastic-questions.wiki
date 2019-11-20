@@ -26,7 +26,7 @@ Create a directory `elaastic-questions-repo` where you have write access.
 `sudo mysql`  
 ```SQL
 CREATE DATABASE `tsaap-notes`; 
-CREATE USER `tsaap`@`localhost` IDENTIFIED BY `tsaap`;
+CREATE USER `tsaap`@`localhost` IDENTIFIED BY 'tsaap';
 GRANT ALL ON `tsaap-notes`.* TO `tsaap`@`localhost`;
 ```
 
