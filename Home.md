@@ -7,7 +7,7 @@ https://git-scm.com/download/linux
 https://www.azul.com/downloads/zulu-community/?&architecture=x86-64-bit&package=jdk  
 `sudo dpkg -i <the .deb file you just downloaded>`
 
-### You need SDKMAN (to manage grails versions)
+### You need SDKMAN (to manage Grails versions)
 https://sdkman.io/install
 
 ### You need Grails 2.3.4
