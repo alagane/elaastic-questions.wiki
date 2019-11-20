@@ -34,5 +34,5 @@ GRANT ALL ON `tsaap-notes`.* TO `tsaap`@`localhost`;
 Run IntelliJ and import the project.  
 When you are asked the JDK to use, select JDK 1.7.  
 Where you are asked where is Grails SDK, choose the directory `/home/<username>/.sdkman/candidates/grails/2.3.4`.  
-Modify the `elaastic-questions/grails-app/conf/Config.groovy` file to set the `tsaap.datastore.path` property (multiple times) to the directory `elaastic-questions-repo` you created before.
+Modify the `elaastic-questions/grails-app/conf/Config.groovy` file to set the `tsaap.datastore.path` property (multiple times) to the directory `elaastic-questions-repo` you created before.  
 Aaaaaand... That's it, click on the green ▶ button to run the project. Once it is ready, your web browser should automatically open the right URL.
